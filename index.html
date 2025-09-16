@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- question 3 -->
+    <input type="password" id="password" placeholder="Enter Password">
+    <button id="togglepass">Show</button>
+    <script>
+        function togglePassword() {
+            const pass = document.getElementById("password")
+            const btn = document.getElementById("togglepass")
+            if (pass.type === "password") {
+                pass.type = "text"
+                btn.innerText = "Hide"
+            }
+            else {
+                pass.type = "password";
+                btn.innerText = "Show"
+            }
+        }
+        document.getElementById("togglepass").addEventListener("click",togglePassword)
+    </script>
+</body>
+
+</html>
